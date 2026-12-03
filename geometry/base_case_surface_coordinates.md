@@ -38,18 +38,17 @@ For each member:
 - No base-case member dimensions may be changed.
 - Additional members will be added only after the base-case CFD case works.
 
-## Initial vertical-placement convention
+## Confirmed vertical-dimension interpretation
 
-For the first geometry model, the underside of the upper deck is taken as
-z = 0 m.
+The underside/base of the upper rectangular deck is the datum:
 
-- Upper deck: z = 0 to z = 1.4 m
-- Upper I-beam flange: z = -0.625 to z = 0 m
-- I-beam web: z = -8.625 to z = -0.625 m
-- Lower I-beam flange: z = -9.25 to z = -8.625 m
+- deck underside: z = 0 m
+- upper deck: z = 0 to z = 1.4 m
+- I-beam vertical dimension: 8.0 m
+- the 8.0 m dimension is measured from the base of the entire deck to the
+  base of the upper rectangular I-beam flange/top of the I-beam web region
+- upper and lower flange thickness: 0.625 m
+- web thickness: 0.35 m
+- flange width: 4.0 m
 
-The 8 m dimension is interpreted as the clear vertical web height between
-the upper and lower flanges.
-
-This is an initial geometric convention based on the coursework drawing and
-will be checked visually before the surface mesh is generated.
+The 8.0 m dimension is not interpreted as the clear web height.
