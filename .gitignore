@@ -29,3 +29,14 @@ __pycache__/
 # Operating-system files
 .DS_Store
 Thumbs.db
+
+# External mesh-generator project and generated mesh cases
+bridge-mesh-187k-team/
+
+# Download archives and Windows metadata
+*.zip
+*:Zone.Identifier
+
+# Python cache
+__pycache__/
+*.py[cod]
