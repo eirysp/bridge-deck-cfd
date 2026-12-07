@@ -44,4 +44,18 @@ At iteration 400:
 ## Conclusion
 
 The mesh passes standard topological and geometric checks, but the first
-wall-adjacent cells are far too large for the selected high-Reynolds |
+wall-adjacent cells are far too large for the selected high-Reynolds-number
+wall-function treatment. The force values are therefore not accepted as final
+aerodynamic predictions.
+
+The baseline is retained as a diagnostic reference. A dedicated gradual
+near-wall block topology is required before final force and force-coefficient
+results are reported.
+
+## Coursework and lecture basis
+
+The coursework requires mesh generation, solver setup, force calculation and
+post-processing. Lecture L05 states that wall functions require the first cell
+to lie in the logarithmic region, approximately 30 < y+ < 300. Lecture L05
+also states that residuals alone are insufficient; forces and other engineering
+outputs must be monitored.
